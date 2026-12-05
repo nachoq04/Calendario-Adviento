@@ -25,10 +25,10 @@ const DIAS_ADVIENTO = [
   // 7 de diciembre: la casilla destacada
   { dia: 7, tipo: "nota", titulo: "Felices 2 años y 5 meses", texto: "Hoy cumplimos 2 años y 5 meses.\n\nGracias por cada charla, cada risa, cada beso, cada abrazo y cada “te amo”. Sos la mujer de mi vida, y nos esperan muchos meses más juntitos. No te olvides nunca lo mucho que te admiro.\n\nTe amo." },
   { dia: 8, tipo: "foto", titulo: "Arte", url: "/fotos/foto-08.jpg.jpeg", pie: "Una foto para encuadrar, sos la obra de arte más linda y perfecta. Me quedaría todo el día solo mirándote." },
-  { dia: 9, tipo: "cancion", titulo: "La playlist de nuestro amor", cancion: "N&N", artista: "Esta es nuestra playlist", dedicatoria: "Canciones para recordar nuestros comienzos y para soñar con nuestro futuro.", link: "https://open.spotify.com/search/nuestra%20cancion" },
+  { dia: 9, tipo: "cancion", titulo: "La playlist de nuestro amor", cancion: "N&N", artista: "Esta es nuestra playlist", dedicatoria: "Canciones para recordar nuestros comienzos y para soñar con nuestro futuro.", link: "https://open.spotify.com/playlist/6T9e5FlNzgYc8ndUZPlyCJ?si=b6be593fa58e40ec&pt=c8767906eea83e8b6e710196718656fe" },
   { dia: 10, tipo: "nota", titulo: "Me hacés reír", texto: "Todavía me río cuando me acuerdo de… (esa anécdota que solo entienden ustedes)." },
   { dia: 11, tipo: "vale", titulo: "Noche de skincare y pelis", premio: "Vale por noche de skincare y pelis", detalle: "Vos elegís la película. Sin quejas de mi parte." },
-  { dia: 12, tipo: "foto", titulo: "Ese viaje", url: "/fotos/foto-12.jpg", pie: "Aquella salida que quiero repetir." },
+  { dia: 12, tipo: "foto", titulo: "Esas tardes inolvidables", url: "/fotos/foto-12.jpg", pie: "Salir y tomar mates con el amor de mi vida." },
   { dia: 13, tipo: "nota", titulo: "Las cosas chiquitas", texto: "Me gusta cómo… (un gesto de ella que te encanta)." },
   { dia: 14, tipo: "cancion", titulo: "Para bailar en la cocina", cancion: "Nombre de la canción", artista: "Artista", dedicatoria: "Me debés este baile.", link: "https://open.spotify.com/search/para%20bailar" },
   { dia: 15, tipo: "vale", titulo: "Sancks", premio: "Vale por unos snacks, dulce o salado", detalle: "Elegí lo que vos quieras." },
