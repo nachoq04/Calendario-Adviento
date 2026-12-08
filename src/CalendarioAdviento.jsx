@@ -24,7 +24,7 @@ const DIAS_ADVIENTO = [
   { dia: 6, tipo: "vale", titulo: "Para relajar", premio: "Vale por masajes", detalle: "30 minutos, sin apuro y sin celular." },
   // 7 de diciembre: la casilla destacada
   { dia: 7, tipo: "nota", titulo: "Felices 2 años y 5 meses", texto: "Hoy cumplimos 2 años y 5 meses.\n\nGracias por cada charla, cada risa, cada beso, cada abrazo y cada “te amo”. Sos la mujer de mi vida, y nos esperan muchos meses más juntitos. No te olvides nunca lo mucho que te admiro.\n\nTe amo." },
-  { dia: 8, tipo: "foto", titulo: "Un regalito", url: "/fotos/foto-08.jpg.jpeg", pie: "Para que sigamos haciendo pastelitos, papas y torta fritas." },
+  { dia: 8, tipo: "foto", titulo: "Un regalito sencillo", url: "/fotos/foto-08.jpg.jpg", pie: "Para que sigamos haciendo pastelitos, papas y torta fritas." },
   { dia: 9, tipo: "cancion", titulo: "La playlist de nuestro amor", cancion: "N&N", artista: "Esta es nuestra playlist", dedicatoria: "Canciones para recordar nuestros comienzos y para soñar con nuestro futuro.", link: "https://open.spotify.com/playlist/6T9e5FlNzgYc8ndUZPlyCJ?si=b6be593fa58e40ec&pt=c8767906eea83e8b6e710196718656fe" },
   { dia: 10, tipo: "nota", titulo: "Me hacés reír", texto: "Todavía me río cuando me acuerdo de… (esa anécdota que solo entienden ustedes)." },
   { dia: 11, tipo: "vale", titulo: "Noche de skincare y pelis", premio: "Vale por noche de skincare y pelis", detalle: "Vos elegís la película. Sin quejas de mi parte." },
