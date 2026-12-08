@@ -1,3 +1,4 @@
+import { Lock, Heart, X, Mail, Camera, Ticket, Music, ExternalLink, Eye, Video, Download } from "lucide-react";
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Lock, Heart, X, Mail, Camera, Ticket, Music, ExternalLink, Eye } from "lucide-react";
 
@@ -30,7 +31,7 @@ const DIAS_ADVIENTO = [
   { dia: 11, tipo: "vale", titulo: "Noche de skincare y pelis", premio: "Vale por noche de skincare y pelis", detalle: "Vos elegís la película. Sin quejas de mi parte." },
   { dia: 12, tipo: "foto", titulo: "Un regalito", url: "/fotos/foto-12.jpg", pie: "Para que te pongas en tus piecitos hermosos" },
   { dia: 13, tipo: "nota", titulo: "Regalito", texto: "El regalo de hoy es... pedímelo cuando me veas" },
-  { dia: 14, tipo: "cancion", titulo: "Un saludo especial", cancion: "Saludo de una amiga", artista: "Renata", dedicatoria: "Otra personita que te quiere mucho", link: "https://open.spotify.com/search/para%20bailar" },
+  { dia: 14, tipo: "video", titulo: "Un mensaje para vos", url: "/videos/video-14.mp4", pie: "Dale play 💌", portada: "/fotos/portada-14.jpg" },
   { dia: 15, tipo: "vale", titulo: "Sancks", premio: "Vale por unos snacks, dulce o salado", detalle: "Elegí lo que vos quieras." },
   { dia: 16, tipo: "foto", titulo: "Receta que tenemos que hacer", url: "/fotos/foto-16.jpg", pie: "Volcán de ñoquis. Podemos hacerla hoy o cuando tengas ganas." },
   { dia: 17, tipo: "nota", titulo: "El reglao de hoy", texto: "Algo simple pero que te puede acompañar en tus momentos de paz." },
@@ -52,6 +53,7 @@ const TIPOS = {
   foto: { Icono: Camera, nombre: "Una foto" },
   vale: { Icono: Ticket, nombre: "Un vale" },
   cancion: { Icono: Music, nombre: "Una canción" },
+     video: { Icono: Video, nombre: "Un video" },
 };
 
 // Usa la fecha y hora local del celular.
@@ -197,6 +199,21 @@ function Foto({ url, pie }) {
 function Contenido({ item }) {
   if (item.tipo === "foto") return <Foto url={item.url} pie={item.pie} />;
 
+     if (item.tipo === "video") {
+    return (
+      <div className="space-y-4">
+        <video src={item.url} poster={item.portada} controls playsInline preload="metadata" className="w-full rounded-2xl bg-black" />
+        {item.pie && <p className="adv-display text-center text-lg leading-snug">{item.pie}</p>}
+        <a
+          href={item.url}
+          download
+          className="flex min-h-[48px] items-center justify-center gap-2 rounded-full border border-[#5c1220]/40 px-5 font-medium"
+        >
+          <Download size={18} /> Descargar video
+        </a>
+      </div>
+    );
+  }
   if (item.tipo === "vale") {
     return (
       <div className="relative overflow-hidden rounded-xl bg-[#5c1220] text-[#f6ecd9]">
