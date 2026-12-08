@@ -28,7 +28,7 @@ const DIAS_ADVIENTO = [
   { dia: 9, tipo: "cancion", titulo: "La playlist de nuestro amor", cancion: "N&N", artista: "Esta es nuestra playlist", dedicatoria: "Canciones para recordar nuestros comienzos y para soñar con nuestro futuro.", link: "https://open.spotify.com/playlist/6T9e5FlNzgYc8ndUZPlyCJ?si=b6be593fa58e40ec&pt=c8767906eea83e8b6e710196718656fe" },
   { dia: 10, tipo: "nota", titulo: "Me hacés reír", texto: "Todavía me río cuando me acuerdo de… (esa anécdota que solo entienden ustedes)." },
   { dia: 11, tipo: "vale", titulo: "Noche de skincare y pelis", premio: "Vale por noche de skincare y pelis", detalle: "Vos elegís la película. Sin quejas de mi parte." },
-  { dia: 12, tipo: "foto", titulo: "Esas tardes inolvidables", url: "/fotos/foto-12.jpg", pie: "Salir y tomar mates con el amor de mi vida." },
+  { dia: 12, tipo: "foto", titulo: "Un regalito", url: "/fotos/foto-12.jpg", pie: "Para que te pongas en tus piecitos hermosos" },
   { dia: 13, tipo: "nota", titulo: "Regalito", texto: "El regalo de hoy es... pedímelo cuando me veas" },
   { dia: 14, tipo: "cancion", titulo: "Un saludo especial", cancion: "Saludo de una amiga", artista: "Renata", dedicatoria: "Otra personita que te quiere mucho", link: "https://open.spotify.com/search/para%20bailar" },
   { dia: 15, tipo: "vale", titulo: "Sancks", premio: "Vale por unos snacks, dulce o salado", detalle: "Elegí lo que vos quieras." },
