@@ -1,6 +1,5 @@
 import { Lock, Heart, X, Mail, Camera, Ticket, Music, ExternalLink, Eye, Video, Download } from "lucide-react";
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { Lock, Heart, X, Mail, Camera, Ticket, Music, ExternalLink, Eye } from "lucide-react";
 
 /* =========================================================================
    1) TU CONTENIDO: lo único que necesitás editar
