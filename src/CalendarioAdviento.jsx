@@ -30,7 +30,7 @@ const DIAS_ADVIENTO = [
   { dia: 11, tipo: "vale", titulo: "Noche de skincare y pelis", premio: "Vale por noche de skincare y pelis", detalle: "Vos elegís la película. Sin quejas de mi parte." },
   { dia: 12, tipo: "nota", titulo: "Un regalo", texto: "Todavía no me llegó tu regalo para este día, perdón. Así que te regalo una lima :)" },
   { dia: 13, tipo: "nota", titulo: "Regalito", texto: "El regalo de hoy es algo que una vez viste y me lo pediste" },
-  { dia: 14, tipo: "foto", titulo: "Un regalito", url: "/fotos/foto-14.jpg", pie: "Para que puedas cerrar los ojos y descansar tranquila. Y para que haga juego con tu pijamita" },
+  { dia: 14, tipo: "foto", titulo: "Un regalito", url: "/fotos/foto-14.jpeg", pie: "Para que puedas cerrar los ojos y descansar tranquila. Y para que haga juego con tu pijamita" },
   { dia: 15, tipo: "vale", titulo: "Sancks", premio: "Vale por unos snacks, dulce o salado", detalle: "Elegí lo que vos quieras." },
   { dia: 16, tipo: "foto", titulo: "Receta que tenemos que hacer", url: "/fotos/foto-16.jpg", pie: "Volcán de ñoquis. Podemos hacerla hoy o cuando tengas ganas." },
   { dia: 17, tipo: "nota", titulo: "El reglao de hoy", texto: "Algo simple pero que te puede acompañar en tus momentos de paz." },
