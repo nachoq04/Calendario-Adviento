@@ -28,9 +28,9 @@ const DIAS_ADVIENTO = [
   { dia: 9, tipo: "cancion", titulo: "La playlist de nuestro amor", cancion: "N&N", artista: "Esta es nuestra playlist", dedicatoria: "Canciones para recordar nuestros comienzos y para soñar con nuestro futuro.", link: "https://open.spotify.com/playlist/6T9e5FlNzgYc8ndUZPlyCJ?si=b6be593fa58e40ec&pt=c8767906eea83e8b6e710196718656fe" },
   { dia: 10, tipo: "foto", titulo: "Un regalito", url: "/fotos/foto-12.jpg", pie: "Para que te pongas en tus piecitos hermosos" },
   { dia: 11, tipo: "vale", titulo: "Noche de skincare y pelis", premio: "Vale por noche de skincare y pelis", detalle: "Vos elegís la película. Sin quejas de mi parte." },
-  { dia: 12, tipo: "nota", titulo: "Me hacés reír", texto: "Todavía me río cuando me acuerdo de… (esa anécdota que solo entienden ustedes)." },
-  { dia: 13, tipo: "nota", titulo: "Regalito", texto: "El regalo de hoy es... pedímelo cuando me veas" },
-  { dia: 14, tipo: "video", titulo: "Un mensaje para vos", url: "/videos/video-14.mp4", pie: "Dale play 💌", portada: "/fotos/portada-14.jpg" },
+  { dia: 12, tipo: "nota", titulo: "Un regalo", texto: "Todavía no me llegó tu regalo para este día, perdón. Así que te regalo una lima :)" },
+  { dia: 13, tipo: "nota", titulo: "Regalito", texto: "El regalo de hoy es algo que una vez viste y me lo pediste" },
+  { dia: 14, tipo: "foto", titulo: "Un regalito", url: "/fotos/foto-14.jpg", pie: "Para que puedas cerrar los ojos y descansar tranquila. Y para que haga juego con tu pijamita" },
   { dia: 15, tipo: "vale", titulo: "Sancks", premio: "Vale por unos snacks, dulce o salado", detalle: "Elegí lo que vos quieras." },
   { dia: 16, tipo: "foto", titulo: "Receta que tenemos que hacer", url: "/fotos/foto-16.jpg", pie: "Volcán de ñoquis. Podemos hacerla hoy o cuando tengas ganas." },
   { dia: 17, tipo: "nota", titulo: "El reglao de hoy", texto: "Algo simple pero que te puede acompañar en tus momentos de paz." },
@@ -39,7 +39,7 @@ const DIAS_ADVIENTO = [
   { dia: 20, tipo: "foto", titulo: "Nosotros", url: "/fotos/foto-20.jpg", pie: "Cómo cambiamos (y cómo no)." },
   { dia: 21, tipo: "nota", titulo: "Un deseo", texto: "El año que viene quiero que hagamos juntos… (un plan)." },
   { dia: 22, tipo: "vale", titulo: "Salida sorpresa", premio: "Vale por una cita sorpresa", detalle: "Solo te digo la hora. Del resto me encargo yo." },
-  { dia: 23, tipo: "cancion", titulo: "Casi Navidad", cancion: "Nombre de la canción", artista: "Artista", dedicatoria: "Para esperar la Nochebuena.", link: "https://open.spotify.com/search/navidad" },
+  { dia: 23, tipo: "video", titulo: "Un mensaje para vos", url: "/videos/video-14.mp4", pie: "Dale play 💌", portada: "/fotos/portada-14.jpg" },
   { dia: 24, tipo: "nota", titulo: "Feliz Nochebuena", texto: "Llegamos a la última casilla.\n\nEl mejor regalo de este año fue compartirlo con vos. Feliz Navidad, mi amor." },
 ];
 
