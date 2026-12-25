@@ -33,14 +33,14 @@ const DIAS_ADVIENTO = [
   { dia: 14, tipo: "foto", titulo: "Un regalito", url: "/fotos/foto-14.jpeg", pie: "Para que puedas cerrar los ojos y descansar tranquila. Y para que haga juego con tu pijamita" },
   { dia: 15, tipo: "foto", titulo: "Un regalito más", url: "/fotos/foto-16.jpeg", pie: "Ya sé que tenés uno, pero es para renovar :)" },
   { dia: 16, tipo: "vale", titulo: "Sancks", premio: "Vale por unos snacks, dulce o salado", detalle: "Elegí lo que vos quieras." },
-  { dia: 17, tipo: "nota", titulo: "El reglao de hoy", texto: "Algo simple pero que te puede acompañar en tus momentos de paz." },
+  { dia: 17, tipo: "nota", titulo: "El reglao de hoy", texto: "Para salir a tomar un heladito, yo invito." },
   { dia: 18, tipo: "vale", titulo: "Cocino yo", premio: "Vale por una comida casera hecha por mí, puede ser un desayuno, almuerzo, cena o un postre.", detalle: "Menú a tu elección. Los platos también los lavo yo." },
   { dia: 19, tipo: "cancion", titulo: "Una para que suene en nuestro casamiento", cancion: "You´re Still The One", artista: "Shania Twain", dedicatoria: "The one that I belong to.", link: "https://open.spotify.com/intl-es/track/3x2ksaXI6EZUWidE2BiLXy?si=2d9351f5576e42f1" },
   { dia: 20, tipo: "foto", titulo: "Nosotros", url: "/fotos/foto-20.jpg", pie: "Cómo cambiamos (y cómo no)." },
-  { dia: 21, tipo: "nota", titulo: "Un deseo", texto: "El año que viene quiero que hagamos juntos… (un plan)." },
+  { dia: 21, tipo: "nota", titulo: "Un deseo", texto: "El año que viene quiero que hagamos juntos un viaje, a dónde nos alcance, pero ir juntitos"." },
   { dia: 22, tipo: "vale", titulo: "Salida sorpresa", premio: "Vale por una cita sorpresa", detalle: "Solo te digo la hora. Del resto me encargo yo." },
-  { dia: 23, tipo: "video", titulo: "Un mensaje para vos", url: "/videos/video-14.mp4", pie: "Dale play 💌", portada: "/fotos/portada-14.jpg" },
-  { dia: 24, tipo: "nota", titulo: "Feliz Nochebuena", texto: "Llegamos a la última casilla.\n\nEl mejor regalo de este año fue compartirlo con vos. Feliz Navidad, mi amor." },
+  { dia: 23, tipo: "vale", titulo: "Sushi", premio: "Vale por una cena de sushi, pago yo", detalle: "Elegí la cantidad y variedad que quieras." },
+  { dia: 24, tipo: "nota", titulo: "Feliz Navidad", texto: "Llegamos a la última casilla.\n\nEl mejor regalo de este año fue compartirlo con vos. Feliz Navidad, mi amor." },
 ];
 
 /* =========================================================================
