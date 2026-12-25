@@ -36,7 +36,7 @@ const DIAS_ADVIENTO = [
   { dia: 17, tipo: "nota", titulo: "El reglao de hoy", texto: "Para salir a tomar un heladito, yo invito." },
   { dia: 18, tipo: "vale", titulo: "Cocino yo", premio: "Vale por una comida casera hecha por mí, puede ser un desayuno, almuerzo, cena o un postre.", detalle: "Menú a tu elección. Los platos también los lavo yo." },
   { dia: 19, tipo: "cancion", titulo: "Una para que suene en nuestro casamiento", cancion: "You´re Still The One", artista: "Shania Twain", dedicatoria: "The one that I belong to.", link: "https://open.spotify.com/intl-es/track/3x2ksaXI6EZUWidE2BiLXy?si=2d9351f5576e42f1" },
-  { dia: 20, tipo: "foto", titulo: "Nosotros", url: "/fotos/foto-20.jpg", pie: "Cómo cambiamos (y cómo no)." },
+  { dia: 20, tipo: "vale", titulo: "Unos panchos", premio: "Vale por unos panchistos, yo pago", pie: "Para comer juntitos" },
   { dia: 21, tipo: "nota", titulo: "Un deseo", texto: "El año que viene quiero que hagamos juntos un viaje, a dónde nos alcance, pero ir juntitos"." },
   { dia: 22, tipo: "vale", titulo: "Salida sorpresa", premio: "Vale por una cita sorpresa", detalle: "Solo te digo la hora. Del resto me encargo yo." },
   { dia: 23, tipo: "vale", titulo: "Sushi", premio: "Vale por una cena de sushi, pago yo", detalle: "Elegí la cantidad y variedad que quieras." },
